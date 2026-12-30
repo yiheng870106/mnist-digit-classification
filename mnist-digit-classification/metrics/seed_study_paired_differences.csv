@@ -1,0 +1,4 @@
+training_seed,deep_3x3_macro_f1,mixed_last_macro_f1,change_in_val2_macro_f1,change_in_val2_accuracy,change_in_val2_loss
+43,0.98711,0.98799,0.00089,0.00089,-0.00525
+44,0.98913,0.98758,-0.00155,-0.00144,0.00159
+45,0.98783,0.99028,0.00245,0.00244,0.00463

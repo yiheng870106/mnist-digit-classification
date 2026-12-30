@@ -1,0 +1,2 @@
+runs,mixed_last_wins,ties,mean_macro_f1_change,std_macro_f1_change,min_macro_f1_change,max_macro_f1_change,initial_selection,final_selection
+3,2,0,0.0006,0.00201,-0.00155,0.00245,mixed_last,deep_3x3
