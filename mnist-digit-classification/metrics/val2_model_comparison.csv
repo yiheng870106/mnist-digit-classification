@@ -1,7 +1,0 @@
-name,val2_loss,val2_accuracy,val2_macro_f1,parameters,best_epoch,epochs_ran,max_epochs,fit_seconds,seconds_per_epoch,val1_loss,val1_accuracy,val1_macro_f1,training_data,weighted_loss,cosine,lr,patience,downsample,cnn_channels,cnn_kernels,input_kernels,input_channels_to_cnn,delta_val2_macro_f1,is_reference
-mixed_last,0.0467,0.9916,0.9915,61834,24,28,50,189.1834,6.7566,0.0478,0.991,0.991,original,False,False,0.001,4,maxpool,"(16, 32, 64)","(3, 3, 5)",grayscale,1,0.0035,False
-input_3_channels,0.0382,0.989,0.9889,29440,7,11,50,76.2023,6.9275,0.0389,0.9884,0.9884,original,False,False,0.001,4,maxpool,"(16, 32, 64)",3,"(3, 5, 7)",3,0.0009,False
-mixed_first,0.0357,0.9887,0.9886,29322,7,11,50,70.2241,6.384,0.0374,0.9879,0.9878,original,False,False,0.001,4,maxpool,"(16, 32, 64)","(5, 3, 3)",grayscale,1,0.0007,False
-deep_3x3,0.0376,0.9881,0.9879,29066,12,16,50,99.4693,6.2168,0.037,0.9889,0.9888,original,False,False,0.001,4,maxpool,"(16, 32, 64)",3,grayscale,1,0.0,True
-input_12_channels_mixed,0.0483,0.9878,0.9877,30994,17,21,50,160.4588,7.6409,0.051,0.988,0.9879,original,False,False,0.001,4,maxpool,"(16, 32, 64)",3,"(3, 5, 7)",12,-0.0002,False
-input_12_channels_3x3,0.0424,0.9873,0.9872,30770,8,12,50,81.634,6.8028,0.0416,0.9883,0.9883,original,False,False,0.001,4,maxpool,"(16, 32, 64)",3,"(3,)",12,-0.0008,False

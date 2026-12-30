@@ -1,2 +1,0 @@
-name,training_seed,best_epoch,test_samples,test_errors,loss,accuracy,macro_f1
-deep_3x3,42,12,10000,85,0.0285,0.9915,0.9914
