@@ -1,0 +1,10 @@
+name,parameters,best_epoch,epochs_ran,max_epochs,fit_seconds,seconds_per_epoch,val_loss,val_accuracy,val_macro_f1,training_data,weighted_loss,cosine,lr,patience,downsample,cnn_channels,cnn_kernels,input_kernels,input_channels_to_cnn
+deep_3x3,29066,12,16,50,99.4693,6.2168,0.037,0.9889,0.9888,original,False,False,0.001,4,maxpool,"(16, 32, 64)",3,grayscale,1
+balanced_train,29066,13,17,50,97.2329,5.7196,0.0377,0.9888,0.9887,equal_counts,False,False,0.001,4,maxpool,"(16, 32, 64)",3,grayscale,1
+cosine,29066,14,18,50,112.8498,6.2694,0.0357,0.9888,0.9887,original,False,True,0.001,4,maxpool,"(16, 32, 64)",3,grayscale,1
+two_blocks_7x7,41610,11,15,50,102.4224,6.8282,0.0403,0.988,0.988,original,False,False,0.001,4,maxpool,"(16, 32)",7,grayscale,1
+two_blocks_5x5,28938,9,13,50,82.6259,6.3558,0.0427,0.9877,0.9876,original,False,False,0.001,4,maxpool,"(16, 32)",5,grayscale,1
+weighted_loss,29066,7,11,50,68.565,6.2332,0.0451,0.987,0.9869,original,True,False,0.001,4,maxpool,"(16, 32, 64)",3,grayscale,1
+baseline,20490,16,20,50,127.5797,6.379,0.0544,0.9866,0.9865,original,False,False,0.001,4,maxpool,"(16, 32)",3,grayscale,1
+no_maxpool_stride2,33546,17,21,50,127.1826,6.0563,0.0759,0.9819,0.9819,original,False,False,0.001,4,stride,"(16, 32, 64)",3,grayscale,1
+shallow_3x3,31530,16,20,50,115.0325,5.7516,0.0684,0.9809,0.9808,original,False,False,0.001,4,maxpool,"(16,)",3,grayscale,1
